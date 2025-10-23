@@ -1,6 +1,6 @@
-# Majalah.com Sentiment Analysis Scraper
+# Ai Sentiment Analysis Scraper 4 Majalah.com
 
-A web scraper that extracts classified posts from Majalah.com and performs sentiment analysis using Together.ai's API.
+A web scraper that extracts classified posts from Majalah.com and performs sentiment analysis using deepseek-ai/DeepSeek-R1-Distill-Llama-70B-free on Together.ai's.
 
 ## Features
 
