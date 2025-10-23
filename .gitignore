@@ -1,0 +1,21 @@
+# Environment files
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files
+*.csv
+*.json
+
+# Debug files
+debug_*
+error_*
+
+# System files
+.DS_Store
